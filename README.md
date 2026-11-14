@@ -1,9 +1,9 @@
-# Privacy Policy for Loot Radar: Find great things
+# Privacy Policy & Terms of Use for Loot Radar: Find great things
 
 **Effective Date:** November 1, 2026  
 **Last Updated:** November 14, 2026
 
-This Privacy Policy describes how **Loot Radar: Find great things** ("Loot Radar", "we", "our", or "the App") collects, uses, and shares your information when you use our mobile application.
+This document describes how **Loot Radar: Find great things** ("Loot Radar", "we", "our", or "the App") collects, uses, and shares your information, as well as the terms governing your use of our mobile application.
 
 ---
 
@@ -87,14 +87,26 @@ You retain full control over your content and account data:
 
 ---
 
-### 8. Changes to This Privacy Policy
+### 8. Changes to This Policy
 
-We may update this Privacy Policy from time to time. Any changes will be posted within the App or on this page with an updated effective date.
+We may update this Privacy Policy and Terms of Use from time to time. Any changes will be posted within the App or on this page with an updated effective date.
 
 ---
 
-### 9. Contact Us
+### 9. Terms of Use & User-Generated Content
 
-If you have questions or concerns regarding this Privacy Policy, please contact us at:  
+By accessing, browsing, or posting listings in **Loot Radar: Find great things**, you agree to be bound by the following terms:
+
+* **Photo Ownership & Copyright:** You represent and warrant that you are the original owner of any photos you upload or have obtained all necessary permissions from the copyright owner to share them publicly. You agree not to upload copyrighted images taken from the internet or third parties.
+* **License to Display:** By submitting listings and images, you grant Loot Radar a non-exclusive, worldwide, royalty-free license to host, display, and distribute that content within the App.
+* **Prohibited Content & Moderation:** You agree not to post illegal, fraudulent, offensive, sexually explicit, or violent content. Automated tools (Google Cloud Vision API) and community reporting mechanisms are used to detect and hide policy-violating listings. We reserve the right to remove any listing and restrict access for any user or device at our sole discretion without prior notice.
+* **Copyright Complaints (DMCA / Notice and Notice):** We respect intellectual property rights in accordance with U.S. (DMCA) and Canadian (Notice and Notice) laws. If you believe a photo or listing in the App infringes your copyright, please contact us at **dhromov.dev@gmail.com** with details identifying the listing, and we will promptly remove it. Repeat infringers will be blocked from posting.
+* **Limitation of Liability & Indemnification:** You host or attend garage sales entirely at your own risk. Loot Radar is not liable for any disputes, injuries, property damage, or losses arising from user interactions. You agree to indemnify and hold harmless the developer of Loot Radar from any claims or damages resulting from content you upload (including unauthorized photos).
+
+---
+
+### 10. Contact Us
+
+If you have questions, copyright notices, or concerns regarding this Privacy Policy and Terms of Use, please contact us at:  
 **Email:** dhromov.dev@gmail.com  
-**Developer:** Loot Radar
+**Developer:** Loot Radar: Find great things
