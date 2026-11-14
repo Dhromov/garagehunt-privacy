@@ -17,7 +17,7 @@ To provide our core services — discovering, listing, and receiving alerts for 
 * **Location Data:**
   * **Approximate and Precise Location (Foreground):** We collect your device's GPS and location data while the App is open to display your location on the map, center listings around you, set notification alert radiuses, and calculate directions. We do not track your location in the background when the App is closed.
 * **Photos and Images:**
-  * If you create a garage sale listing, the App accesses your camera and/or photo gallery with your permission to allow you to upload images (3–5 photos) depicting the sale items. 
+  * If you create a garage sale listing, you can select images (3–5 photos) depicting the sale items via the standard Android system Photo Picker without granting the App broad access to your entire photo gallery.
   * Uploaded photos are scanned via automated content moderation systems (Google Cloud Vision API) solely to detect inappropriate or disallowed content before publication.
 * **Listing Content:**
   * Details you submit, such as event addresses, descriptions, operating hours, and approximate price ranges.
@@ -67,7 +67,6 @@ We use the collected information for the following purposes:
 
 * `ACCESS_FINE_LOCATION` / `ACCESS_COARSE_LOCATION`: To center the map and locate nearby garage sales.
 * `POST_NOTIFICATIONS`: To deliver alerts about nearby garage sales.
-* `CAMERA` / `READ_MEDIA_IMAGES`: To allow uploading photos for your listings.
 
 You may revoke any of these permissions at any time through your Android device settings.
 
