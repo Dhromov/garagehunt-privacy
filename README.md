@@ -1,9 +1,9 @@
-# Privacy Policy for GarageHunt
+# Privacy Policy for Loot Radar: Find great things
 
 **Effective Date:** November 1, 2026  
-**Last Updated:** November 1, 2026
+**Last Updated:** November 14, 2026
 
-This Privacy Policy describes how **GarageHunt** ("we", "our", or "the App") collects, uses, and shares your information when you use our mobile application.
+This Privacy Policy describes how **Loot Radar: Find great things** ("Loot Radar", "we", "our", or "the App") collects, uses, and shares your information when you use our mobile application.
 
 ---
 
@@ -11,6 +11,9 @@ This Privacy Policy describes how **GarageHunt** ("we", "our", or "the App") col
 
 To provide our core services — discovering, listing, and receiving alerts for nearby garage sales — we may collect and process the following information:
 
+* **Account and Authentication Information:**
+  * **Anonymous Authentication:** When using Quick Post features without creating a full profile, Firebase generates an anonymous user identifier (`UID`) solely to link and manage your active listing.
+  * **Google Sign-In (Optional):** If you choose to sign in with your Google Account, we collect your basic profile information (such as your email address, display name, and unique Google UID) to authenticate your account and allow you to manage multiple listings across devices.
 * **Location Data:**
   * **Approximate and Precise Location (Foreground):** We collect your device's GPS and location data while the App is open to display your location on the map, center listings around you, set notification alert radiuses, and calculate directions. We do not track your location in the background when the App is closed.
 * **Photos and Images:**
@@ -31,6 +34,7 @@ We integrate trusted third-party services that may collect information used to i
 * **Google Play Services:** Fundamental app runtime services.
 * **Google Maps Platform:** Interactive mapping, geocoding, and map rendering.
 * **Firebase (Google LLC):**
+  * *Firebase Authentication:* Managing anonymous sessions and optional Google Sign-In accounts.
   * *Firebase Cloud Firestore & Storage:* Storing listing metadata and compressed listing images.
   * *Firebase Cloud Messaging (FCM):* Delivering real-time sale alert notifications.
 * **Google AdMob:**
@@ -44,7 +48,7 @@ We integrate trusted third-party services that may collect information used to i
 
 We use the collected information for the following purposes:
 * Displaying active garage sales on the interactive map.
-* Publishing and managing your garage sale listings.
+* Authenticating your session and enabling you to publish, edit, or delete your garage sale listings.
 * Sending push notifications when a new sale is published within your selected radius.
 * Preventing prohibited, offensive, or fraudulent listings via automated image and text moderation.
 * Serving banner advertisements to support ongoing App maintenance.
@@ -53,7 +57,7 @@ We use the collected information for the following purposes:
 
 ### 4. Data Sharing and Retention
 
-* **Public Visibility:** When you publish a listing, the photos, descriptions, hours, prices, and address you provide become publicly visible to other GarageHunt users on the map.
+* **Public Visibility:** When you publish a listing, the photos, descriptions, hours, prices, and address you provide become publicly visible to other Loot Radar users on the map. Your personal email address is never displayed publicly.
 * **Automatic Expiration:** All listing data and associated photos are automatically deleted from our servers upon reaching the specified end date of the event.
 * **Sale / Transfer:** We do not sell, rent, or trade your personal information or location history to any third parties.
 
@@ -71,15 +75,15 @@ You may revoke any of these permissions at any time through your Android device 
 
 ### 6. Children's Privacy
 
-GarageHunt is not directed to individuals under the age of 13 (or under 16 where applicable by law). We do not knowingly collect personal information from children. If we become aware that a child has provided us with personal information, we take immediate steps to delete such data.
+Loot Radar is not directed to individuals under the age of 13 (or under 16 where applicable by law). We do not knowingly collect personal information from children. If we become aware that a child has provided us with personal information, we take immediate steps to delete such data.
 
 ---
 
 ### 7. User Rights and Data Deletion
 
-You retain full control over your content:
+You retain full control over your content and account data:
 * You can remove your listing at any time directly within the App via the **"Manage My Listing"** screen by tapping **"Delete / Cancel Sale"**.
-* To request manual deletion of any associated data or FCM tokens, please contact us at the support email provided below.
+* If you signed in with a Google Account and wish to permanently delete your account record and all associated data from our servers, please contact us at the support email below with the subject line **"Account Deletion Request"**, and we will process your request within 7 business days.
 
 ---
 
@@ -93,4 +97,4 @@ We may update this Privacy Policy from time to time. Any changes will be posted 
 
 If you have questions or concerns regarding this Privacy Policy, please contact us at:  
 **Email:** dhromov.dev@gmail.com  
-**Developer:** GarageHunt
+**Developer:** Loot Radar
