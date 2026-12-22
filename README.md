@@ -96,6 +96,8 @@ Copyright Complaints (DMCA / Notice and Notice): We respect intellectual propert
 Limitation of Liability & Indemnification: You host or attend garage sales entirely at your own risk. Loot Radar is not liable for any disputes, injuries, property damage, or losses arising from user interactions. You agree to indemnify and hold harmless the developer of Loot Radar from any claims or damages resulting from content you upload (including unauthorized photos).
 10. Contact Us
 
+11. Sale Visit Timestamp (Activity Indicator): To display crowd levels and activity trends on the map, the app temporarily stores only a visit timestamp (without storing your exact coordinates or location) for up to 3 hours, after which the record expires and is no longer used.
+
 If you have questions, copyright notices, or concerns regarding this Privacy Policy and Terms of Use, please contact us at:
 Email: dhromov.dev@gmail.com
 App: Loot Radar: Find great things
